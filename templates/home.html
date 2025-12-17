@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wuthering Waves - Start Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="video-container">
+        <video autoplay muted loop id="bg-video">
+            <source src="{{ url_for('static', filename='video/login_loop.mp4') }}" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <div class="ui-container">
+        <div class="logo-area">
+            <h1 class="game-logo">WUTHERING WAVES</h1>
+            <p class="subtitle">TEAM POTENTIAL CALCULATOR</p>
+        </div>
+
+        <div class="start-area">      
+            <button id="btn-solaris" class="btn-solaris" onclick="enterApp()">
+                <div class="btn-content">
+                    <span class="server-name">Solaris-3</span>
+                    <span class="click-text">CLICK TO START</span>
+                </div>
+            </button>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 Project Wuwa Calculator. Fan-made Tool.</p>
+        </div>
+    </div>
+
+    <script>
+        const enterSound = new Audio("{{ url_for('static', filename='audio/deploy-sound.wav') }}");
+        const hoverSound = new Audio("{{ url_for('static', filename='audio/hover-sound.wav') }}");
+        
+        enterSound.volume = 0.5;
+        hoverSound.volume = 0.3;
+
+        document.getElementById('btn-solaris').addEventListener('mouseenter', () => {
+            hoverSound.currentTime = 0;
+            hoverSound.play().catch(() => {});
+        });
+
+        function enterApp() {
+            const btn = document.getElementById('btn-solaris');
+            enterSound.play();
+            btn.classList.add('clicked');
+            document.body.style.transition = "opacity 1.5s ease";
+            document.body.style.opacity = "0";
+            setTimeout(() => {
+                window.location.href = "{{ url_for('calculator') }}";
+            }, 1500);
+        }
+    </script>
+</body>
+</html>

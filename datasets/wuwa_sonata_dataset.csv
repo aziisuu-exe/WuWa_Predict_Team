@@ -1,0 +1,23 @@
+Sonata_Name;2_pc_desc;2_pc_Type;2_pc_Value;3_pc_desc;3_pc_Type;3_pc_Value;5_pc_desc;5_pc_Type;5_pc_Value;Image_Path
+Celestial Light;Spectro DMG +10%.;Spectro_DMG;10;-;-;-;Spectro DMG +30%;Spectro_DMG;30;images_sonata\celestial_light.png
+Crown of Valor;-;-;-;ATK +6%, Crit DMG +20%;Crit_DMG;20;-;-;-;images_sonata\crown_of_valor.png
+Dream of the Lost;-;-;-;Crit DMG +20%, Echo Skill DMG +35%;Crit_DMG;20;-;-;-;images_sonata\dream_of_the_lost.png
+Empyrean Anthem;Energy Regen +10%.;Energy_Regen;10;-;-;-;Coordinated Attack DMG +80%, ATK +20%;ATK;20;images_sonata\empyrean_anthem.png
+Eternal Radiance;Spectro DMG +10%.;Spectro_DMG;10;-;-;-;Crit Rate +20%, Spectro DMG +15%;Crit_Rate;20;images_sonata\eternal_radiance.png
+Flamewing's Shadow;-;-;-;Crit Rate +20%, Echo Skill Crit Rate +20%, Fusion DMG +16%;Crit_Rate;20;-;-;-;images_sonata\flamewing_s_shadow.png
+Flaming Clawprint;Fusion DMG +10%.;Fusion_DMG;10;-;-;-;Fusion DMG +15%, Resonance Liberation +20%;Fusion_DMG;15;images_sonata\flaming_clawprint.png
+Freezing Frost;Glacio DMG +10%.;Glacio_DMG;10;-;-;-;Glacio DMG +30%;Glacio_DMG;30;images_sonata\freezing_frost.png
+Frosty Resolve;Resonance Skill DMG +12%;Resonance_Skill_DMG;12;-;-;-;Glacio DMG +22.5%, Resonance Skill DMG +18%;Glacio_DMG;22;images_sonata\frosty_resolve.png
+Gusts of Welkin;Aero DMG +10%.;Aero_DMG;10;-;-;-;Aero DMG +30%;Aero_DMG;30;images_sonata\gusts_of_welkin.png
+Havoc Eclipse;Havoc DMG +10%.;Havoc_DMG;10;-;-;-;Havoc DMG +30%;Havoc_DMG;30;images_sonata\havoc_eclipse.png
+Law of Harmony;-;-;-;Heavy Attack DMG +30%, Echo Skill DMG +16%;Heavy_Attack;30;-;-;-;images_sonata\law_of_harmony.png
+Lingering Tunes;ATK +10%.;ATK;10;-;-;-;ATK +20%, Outro Skill DMG +60%;ATK;20;images_sonata\lingering_tunes.png
+Midnight Veil;Havoc DMG +10%.;Havoc_DMG;10;-;-;-;Havoc DMG +15%;Havoc_DMG;15;images_sonata\midnight_veil.png
+Molten Rift;Fusion DMG +10%.;Fusion_DMG;10;-;-;-;Fusion DMG +30%;Havoc_DMG;30;images_sonata\molten_rift.png
+Moonlit Clouds;Energy Regen +10%.;Energy_Regen;10;-;-;-;ATK +22.5%;ATK;22;images_sonata\moonlit_clouds.png
+Rejuvenating Glow;Healing Bonus +10%.;Healing_Bonus;10;-;-;-;ATK +15%;ATK;15;images_sonata\rejuvenating_glow.png
+Sierra Gale;Aero DMG +10%.;Aero_DMG;10;-;-;-;Aero DMG +30%;Aero_DMG;30;images_sonata\sierra_gale.png
+Thread of Severed Fate;-;-;-;ATK +20%, +30% Resonance Liberation DMG;ATK;20;-;-;-;images_sonata\thread_of_severed_fate.png
+Tidebreaking Courage;Energy Regen +10%.;Energy_Regen;10;-;-;-;ATK +15%, Havoc +30%, Spectro +30%, Aero +30%, Glacio +30%, Electro +30%, Fusion +30%;ATK;15;images_sonata\tidebreaking_courage.png
+Void Thunder;Electro DMG +10%.;Electro_DMG;10;-;-;-;Electro DMG +30%;Electro_DMG;30;images_sonata\void_thunder.png
+Windward Pilgrimage;Aero DMG +10%.;Aero_DMG;10;-;-;-;Crit Rate +10%, Aero DMG +30%;Crit_Rate;10;images_sonata\windward_pilgrimage.png
