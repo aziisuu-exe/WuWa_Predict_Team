@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+tempCodeRunnerFile.py
+
+venv/
+.venv/
+env/
+.env
+
+*.pkl
+!model_wuwa_fixed.pkl
+.ipynb_checkpoints
+datasets/
